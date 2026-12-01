@@ -26,5 +26,13 @@
     "scripts",
     "locale/*.json",
     "icon.svg"
-  ]
+  ],
+  "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PerryLink/dsh-plugin-certification.git"
+  },
+  "scripts": {
+    "check": "node scripts/check-freshness.mjs"
+  }
 }
